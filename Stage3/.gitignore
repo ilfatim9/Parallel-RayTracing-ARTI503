@@ -1,0 +1,6 @@
+serial
+parallel
+*.exe
+*.ppm
+*.csv
+__pycache__/
